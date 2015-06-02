@@ -1,0 +1,6 @@
+# Az ISODATA klaszterezési eljárás
+## Klaszterezés
+Műholdfelvételek klaszterezése során az adott felvételek intenzitásterének értékeit bontjuk adatosztályokra bizonyos feltételek mentén. A megfelelő feltételeket kielégítő adatosztályok megfeleltethetőek tematikus osztályoknak, melyek jelölhetnek erdős, veteményes vagy belvízzel elárasztott területeket. A megfeleltetés során az adatosztályok elemeihez tartozó pixelek meghatározása is feladat, mivel az intenzitástér kapcsolata nem közvetlen a pixel koordinátákkal és azok értékeivel.
+
+## Intenzitás tér
+Az intenzitás vagy más néven spektrális tér a vizsgált felvétel(kép) adott sávjain megjelenő intenzitás értékek egymáshoz viszonyított gyakoriságát adja. Érthetőbben, egy példán keresztül bemutatva (ahogyan a programban is alkalmazva van), legyen adott a műhold felvétel két sávja (pán-kromatikus, közeli-, közepes-, távoli-infra, stb. közül kettő). E két sávot (most: alfa és béta sávok) ábrázolva x és y tengelyként egy derékszögű koordináta rendszerben a rendszer pontjainak P(x,y) koordinátái azt adják meg hogy alfa sávon x intenzitás...  

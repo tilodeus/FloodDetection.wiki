@@ -4,7 +4,6 @@ Műholdfelvételek klaszterezése során az adott felvételek intenzitásteréne
 
 ## Intenzitás tér
 Az intenzitás vagy más néven spektrális tér a vizsgált felvétel(kép) adott sávjain megjelenő intenzitás értékek egymáshoz viszonyított gyakoriságát adja. Érthetőbben, egy példán keresztül bemutatva (ahogyan a programban is alkalmazva van), legyen adott a műhold felvétel két sávja (pán-kromatikus, közeli-, közepes-, távoli-infra, stb. közül kettő). E két sávot (most: alfa és béta sávok) ábrázolva x és y tengelyként egy derékszögű koordináta rendszerben a rendszer pontjainak P(x,y) koordinátái azt adják meg hogy alfa sávon x intenzitás, béta sávon y intenzitás mérhető, a pontokhoz magukhoz pedig az ilyen esetek előfordulásának számát rendeljük. Kézenfekvő módon a teret mátrixokon ábrázolva az i,j indexek a lehetséges intenzitás értékeket mutatják sávonként (0-255) míg az index alatti értékek a két sávon i,j intenzitást mért értékek előfordulási számát. Azaz egy Int[123,45]=12 jelentése, hogy 12 olyan pixelt találtunk egy NxM-es képen, melynek alfa sávon (melyhez az i van most rendelve) 123-as intenzitása és béta sávon (~j) 45-ös intenzitása volt. Láthatjuk, hogy így megszűnt a közvetlen kapcsolatunk a pixelekkel, melyek ezeket az értékeket produkálták, így a pixelek beazonosítása az intenzitástér értékeinek megfelelően külön feladatot képez.
-![](https://www.dropbox.com/s/tttzyfzebcpiy0j/intter.png?dl=0)
 
 ## ISODATA
 Az ISODATA osztályozás neve az Iterative Self-Organizing Data Analysis Technique (Gonzalez és Tou, 1974) kifejezés rövidítése. Jelentése: Ismétlődő önszervező adatelemző módszer. 
@@ -12,4 +11,3 @@ Ismétlődő (iteratív), mert a teljes klasszifikációt megismétli, amíg az 
 Önszervező, mert minimális felhasználói segédlet szükséges a klaszterek kijelöléséhez. 
 Adatelemző, mert a spektrális tér elemeinek elemeit mint adatokat felhasználva valamilyen feltétel mentén válogatva osztályokba rendezve az így kapott eredményt vizsgálva határoz az osztályozás jóságáról, majd a döntés szerint folytatja az eljárást vagy prezentálja a megoldást.
 Az ISODATA a minimális spektrális távolságok módszerét alkalmazza a pixelek osztályba sorolásakor. Az osztályozás meghatározott számú klaszter átlagértékének a megadásával kezdődik és ez ismétlődik, úgy hogy a klaszterközepek folyamatosan módosulnak egy új pixel osztályba sorolása után.
-[TODO: ÁBRA?]

@@ -1,5 +1,5 @@
 # Az FDModel osztály
-AZ FDModel osztály a modell oldal vezérlőegysége. Feladata, hogy a példányosított BandLoader és OurISODATA osztályok működtetésével levezényelje a probléma megoldását. A BandLoader az input sávok párjainak permutációját állítja elő az FDModel számára, hogy az ciklusba szervezze a párok feldolgozását. A ciklus megállási feltétele, hogy már feldolgoztuk az összes lehetséges sávpár kombinációt (melyeket a BandLoader biztosít). A modell fő függvénye egy ciklust biztosít amely pass-okban fut le, minden pass egy sáv párra futtatja a belvíz detektáló eljárásunkat.
+Az FDModel osztály a modell oldal vezérlőegysége. Feladata, hogy a példányosított BandLoader és OurISODATA osztályok működtetésével levezényelje a probléma megoldását. A BandLoader az input sávok párjainak permutációját állítja elő az FDModel számára, hogy az ciklusba szervezze a párok feldolgozását. A ciklus megállási feltétele, hogy már feldolgoztuk az összes lehetséges sávpár kombinációt (melyeket a BandLoader biztosít). A modell fő függvénye egy ciklust biztosít amely pass-okban fut le, minden pass egy sáv párra futtatja a belvíz detektáló eljárásunkat.
 
 ## Adattagok
 ### public vector<double> goodnesses

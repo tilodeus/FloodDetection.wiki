@@ -3,10 +3,10 @@
 ## Architektúra
 Programunk megvalósításához a ModellView architektúrát választottuk, mivel úgy gondoltuk az adott feladatot ebben a legegyszerűbb megvalósítani.
 Tekintve, hogy a program nem igényelt különösebben bonyolult grafikus interfészt a View oldal egy lecsupaszított konzolos menüben kimerül, melynek nincs más feladata, mint a felhasználói use-casek elérhetőségét biztosítsa és meghívja a Model logikájának megfelelő részeit - esetleg onnan visszaolvassa az eredményt.
-Felhazsnálói use-casek:
+A felhasználói use-casek:
 * A feladat végrehajtása
 * Unittestek lefuttatása
-* Kilépéps
+* Kilépés
 A nézeti oldalt az FDView osztály valósítja meg.
 
 A Modell feladata az üzleti logika megvalósítása.

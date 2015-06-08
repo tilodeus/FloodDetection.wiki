@@ -20,6 +20,7 @@ Továbbfejlesztett Modell oldalunk az eredeti modell széttördeléséből és m
 A modell 3 osztálya 3 különböző és fő feladatot lát el. Az FDModel osztály a vezérlő egység, melyben a másik két osztály egy-egy példánya privát adattagként szerepel. A vezérlő objektum a BandLoader segítségével betölti a program input mappájában elhelyezett képeket és átadja felhasználásra az OurISODATA osztály adattagjainak. Az így megkapott képeket az OurISODATA feldolgozza és végrehajtja rajtuk az ISODATA klaszterezési eljárást, a kapott adatoknak megfelelő képeket generál, meghatározza a pontosságát és kiírja a végeredményeket. A számolás több függvényhíváson keresztül megy végbe, melyet az OurISODATA osztály felügyel. FDModel oldalon a vezérlés más körül összpontosul, ott a cél, hogy az eljárások melyet az OurISODATA hajt végre megfelelő sorrendben és számosságban történjenek.
 
 A mi ISODATA-nk egy többsávos műholdfelvétel sávpárján hajtódik végre. Mivel a műholdfelvételek több, akár 10+ sávosak is lehetnek, így a párok kombinációi változhatnak és más-más párok más-más eredményt adhatnak az adott feladatra (ami jelen esetben a belvíz detektálása). Emiatt az FDModel a BandLoader segítségével a betöltött képek egy páronkénti permutációját előállítva, majd azon végig iterálva átadja a párokat az OurISODATA osztálynak ami végrehajtva a klaszterezést ítéletet mond az adott párok alkalmasságáról.
+
 A programot építő osztályokat a megfelelő fejezetekben tárgyaljuk.
 
 ## Input

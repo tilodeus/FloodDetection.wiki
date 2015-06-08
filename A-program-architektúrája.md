@@ -7,6 +7,7 @@ A felhasználói use-casek:
 * A feladat végrehajtása
 * Unittestek lefuttatása
 * Kilépés
+
 A nézeti oldalt az FDView osztály valósítja meg.
 
 A Modell feladata az üzleti logika megvalósítása.
@@ -15,6 +16,7 @@ Továbbfejlesztett Modell oldalunk az eredeti modell széttördeléséből és m
 * FDModel
 * BandLoader
 * OurISODATA
+
 A programot építő osztályokat alább tárgyaljuk.
 
 ## FDView osztály

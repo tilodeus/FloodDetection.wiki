@@ -28,6 +28,7 @@ A program inputja a műholdfelvétel spektrális felbontásában szereplő sávo
 * band#.tif (ahol # a sávok sorszámát jelöli)
 * referency.tif
 * natural_waters.tif
+
 KITÉRŐ: kísérlet volt arra, hogy a program bemenetére egy multispketrális .tif kiterjesztésű műholdfelvételt helyezzünk és GDAL könyvtár segítségével szétbontsuk a képet a fentebb említett bemeneti fájlokra. Ez a funkcionalitás a BandLoader osztályba került volna nyilvánvalóan, mindazonáltal a kísérlet megbukott két okból is. Elsősorban jelentős akadályt okozott, hogy a témában egyikünk sem volt járatos. Másodsorban pedig problémába ütköztünk akkor is, mikor a témában oktató vagy ismertető anyagot kerestünk, melyek meglehetősen szegényesnek bizonyultak. A környezet beállítása is kényes volt és nem is teljesen sikerült - így a végleges programból ezt kivettük, de a kísérleti kódokat letisztítva komment formájában benn hagytuk, fenntartva annak az esetét, hogy valami apróságon csúszott el.
 
 ## Output

@@ -1,4 +1,4 @@
-# FDView osztály
+# Az FDView osztály
 A nézeti oldalt megvalósító osztály függvényeinek feladata a felhasználóval való kapcsolattartás. Adott feladatunk, azonban túl sok interaktivitást nem különösebben igényel, így ez a réteg meglehetősen vékonynak nevezhető. Példányosítás után legenerál egy konzolos menüt, mely a billentyűről érkező inputot feldolgozva küld utasítást az üzleti logika felé.
 
 ## Adattagok

@@ -1,6 +1,11 @@
 # FDView osztály
 A nézeti oldalt megvalósító osztály függvényeinek feladata a felhasználóval való kapcsolattartás. Adott feladatunk, azonban túl sok interaktivitást nem különösebben igényel, így ez a réteg meglehetősen vékonynak nevezhető. Példányosítás után legenerál egy konzolos menüt, mely a billentyűről érkező inputot feldolgozva küld utasítást az üzleti logika felé.
 
+## Adattagok
+### Model model
+A Model osztálytípusú model adattag a modell réteget foglalja magában. A példány segítségével meghívhatjuk a belvízes területeket detektáló algoritmusokat.
+
+## Függvények
 ### FDView(string message) konstruktor
 A nézetet megvalósító osztály konstruktora egy string paraméterrel kerül meghívásra, ahol a string paraméter azonnal átadásra kerül a menügenerátor függvénynek.
 ### private void generateMenu(string mesage)
